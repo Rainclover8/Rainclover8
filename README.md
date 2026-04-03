@@ -2,17 +2,21 @@
 # 💫 About Me:
 Merhaba! 👋 Ben Baran Çiçek.
 
-4 yıllık yazılım geliştirme deneyimine sahip bir yazılımcı olarak, JavaScript, TypeScript, React, React Native, Swift, Python ve Django gibi teknolojilerle çalışıyorum.
+Yazılım (Full Stack) ve donanım (IoT, Mikrodenetleyiciler) dünyasını birleştirerek uçtan uca çözümler üreten tutkulu bir Geliştirici ve Maker'ım. 4 yıllık yazılım serüvenimde modern web/mobil mimarilerinden, yapay zeka destekli otonom sistemlere kadar geniş bir yelpazede çalışıyorum.
 
-Web ve mobil uygulama geliştirme konularında geniş bir perspektife sahibim. React ve React Native ile modern, ölçeklenebilir uygulamalar geliştirirken, Swift ve native  ile iOS-ANDROID uygulamaları yazıyorum. Aynı zamanda, Python ve Django kullanarak güçlü backend sistemleri oluşturuyorum.
+🚀 Neler Yapıyorum?
 
-Şu anda kendimi sürekli geliştirerek, yenilikçi projeler üretiyor ve açık kaynak topluluklarına katkıda bulunarak deneyimimi genişletiyorum. Yeni teknolojileri keşfetmeyi, yazılım dünyasındaki trendleri takip etmeyi ve farklı alanlarda becerilerimi güçlendirmeyi seviyorum.
+💻 Yazılım Geliştirme: React, Next.js, TypeScript ve TailwindCSS ile modern, ölçeklenebilir web uygulamaları geliştiriyorum. Mobil tarafta React Native ve Swift ile iOS-Android çözümleri üretiyor; backend süreçlerini Python, Django ve Supabase ile yönetiyorum.
 
-GitHub profilimdeki projelerimi inceleyerek yazılım geliştirme yetkinliklerim hakkında daha fazla bilgi edinebilirsiniz.
-Her türlü geri bildirim ve işbirliği teklifine açığım!
+⚙️ Donanım & IoT: Dijital dünyayı fiziksel donanımlarla buluşturmayı seviyorum. ESP32, Arduino ve çeşitli sensörlerle akıllı cihazlar tasarlıyor, FDM ve reçineli 3D yazıcılarımla projelerimin fiziksel prototiplerini üretiyorum.
+
+🤖 Yapay Zeka & Projeler: Altay Tech takım lideri olarak Teknofest projeleri (CanÖzü, TanıTart) yürütüyor; görüntü işleme (Computer Vision) ve otomasyon üzerine yoğunlaşıyorum.
+
+Şu anda Dijital Dönüşüm Elektroniği bölümündeki eğitimimle akademik altyapımı güçlendirirken, bir yandan da reel sektör projeleri üretiyor ve yeni teknolojiler keşfediyorum.
+
+GitHub profilimdeki repoları inceleyerek hem yazılım mimarilerim hem de donanım entegrasyonlarım hakkında fikir edinebilirsiniz. Her türlü geri bildirim, açık kaynak katkısı ve işbirliği teklifine açığım!
 
 Teşekkürler! 🚀
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/baranncicek19) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/baran-çiçek) 
