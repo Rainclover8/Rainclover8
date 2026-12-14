@@ -2,7 +2,7 @@
 # 💫 Hakkımda
 Merhaba! 👋 Ben **Baran Çiçek**: yazılım ile donanımın buluştuğu ürünleri uçtan uca geliştiren bir **Full Stack geliştirici ve Maker**.
 
-🎓 **SUBÜ Hendek MYO – Dijital Dönüşüm Elektroniği** öğrencisiyim · 🛠️ **SUBÜ-HYDRA Teknoloji Topluluğu** takım kaptanıyım (TEKNOFEST & TÜBİTAK projelerinin teknik liderliği) · 👨‍🏫 Deneyap eğitmen adayı
+🎓 **SUBÜ Hendek MYO – Dijital Dönüşüm Elektroniği** öğrencisiyim · 🛠️ **SUBÜ-HYDRA Teknoloji Topluluğu** takım kaptanıyım (TEKNOFEST & TÜBİTAK projelerinin teknik liderliği) 
 
 - 💻 **Yazılım:** React, Next.js, TypeScript, Tailwind · Python, Django, Node.js, Supabase
 - 🤖 **Yapay Zekâ & Görüntü İşleme:** PyTorch, OpenCV, YOLO, MediaPipe, LLM entegrasyonu (Gemini), konuşma tanıma / TTS
